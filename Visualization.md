@@ -3,11 +3,12 @@ Visualization is a Gema module that allows us to get some ways of getting some g
 #### Heatmap
 
 `visualization.heat_map(classification)`: It receives a classification object and shows a heatmap of activations.
+![](https://gema.adriiiprieto.es/assets/images/Image03.png)
 
 #### Elevation map
 
 `visualization.elevation_map(classification) `: The same as the heat_map but on 3D
-
+![](https://gema.adriiiprieto.es/assets/images/Image04.png)
 #### Characteristics Graphs
 
 `visualization.characteristics_graph(map, row, column, labels) `: 
@@ -17,12 +18,13 @@ Visualization is a Gema module that allows us to get some ways of getting some g
 `visualization.characteristics_bargraph(map, row, column, labels) `: 
 
 ​	Same as the previous one, but provides a bar-graph instead of a line graph.
-
+![](https://gema.adriiiprieto.es/assets/images/Image02.png)
 #### Neurons per Number of Activations
 
 `visualization.neurons_per_num_activations_map(classification)`:
 
 It shows how many patterns (X axis) have been recognized by how many neurons (Y axis).
+![](https://gema.adriiiprieto.es/assets/images/Image01.png)
 
 #### Codebook vector
 
