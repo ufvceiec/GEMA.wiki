@@ -14,11 +14,11 @@ Visualization is a Gema module that allows us to get some ways of getting some g
 `visualization.characteristics_graph(map, row, column, labels) `: 
 
 ​	Provides a line graph to show a neuron's weights. The neuron is located on the `row` and `column` of the `map`. `labels`is an array containing the names of each of the characteristics.
+![](https://gema.adriiiprieto.es/assets/images/Image02.png)
 
 `visualization.characteristics_bargraph(map, row, column, labels) `: 
 
 ​	Same as the previous one, but provides a bar-graph instead of a line graph.
-![](https://gema.adriiiprieto.es/assets/images/Image02.png)
 #### Neurons per Number of Activations
 
 `visualization.neurons_per_num_activations_map(classification)`:
