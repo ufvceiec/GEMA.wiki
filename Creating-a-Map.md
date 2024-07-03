@@ -66,3 +66,4 @@ To initialize a map we will call the constructor and save it on a variable:
   - `'random'`: values between 0 and 1
   - `'random_negative'`: values between -1 and 1
   - `'sample'`: random values based on the training data
+  - `'PCA'`: values given by a linear combination of the two first principal components of the training data.
